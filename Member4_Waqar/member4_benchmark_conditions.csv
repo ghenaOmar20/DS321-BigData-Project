@@ -1,0 +1,2 @@
+shuffle_partitions,spark_version,application_name
+4,4.2.1,DS321_YellowTaxi_Analysis
