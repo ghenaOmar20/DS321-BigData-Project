@@ -1,0 +1,5 @@
+sample,engine,median,min,max
+sample_100k,pandas,0.0523,0.0508,0.0562
+sample_100k,spark,1.2802,0.9903,1.3505
+sample_1m,pandas,0.1853,0.1746,0.1854
+sample_1m,spark,1.5807,1.0678,1.8935

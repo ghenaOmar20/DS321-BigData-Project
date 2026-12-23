@@ -1,0 +1,13 @@
+sample,engine,run,sec,groups
+sample_100k,pandas,1,0.0562,366
+sample_100k,pandas,2,0.0508,366
+sample_100k,pandas,3,0.0523,366
+sample_100k,spark,1,1.2802,366
+sample_100k,spark,2,1.3505,366
+sample_100k,spark,3,0.9903,366
+sample_1m,pandas,1,0.1853,469
+sample_1m,pandas,2,0.1746,469
+sample_1m,pandas,3,0.1854,469
+sample_1m,spark,1,1.0678,469
+sample_1m,spark,2,1.8935,469
+sample_1m,spark,3,1.5807,469

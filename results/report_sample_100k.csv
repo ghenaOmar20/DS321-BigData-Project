@@ -1,0 +1,2 @@
+sample,rows,unique_record_id,null_record_id,null_pickup,excluded_zones_count
+sample_100k,100000,True,0,0,405
