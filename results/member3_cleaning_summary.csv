@@ -1,0 +1,12 @@
+stage,rows
+raw_rows,5972150
+excluded_outside_source_range,19
+excluded_invalid_pickup_id,0
+excluded_unknown_zone_264,20021
+excluded_outside_nyc_265,3091
+excluded_ewr_zone_1,582
+excluded_dropoff_before_pickup,15
+excluded_reversal_record,61541
+clean_rows_before_report_filter,5886881
+reference_clean_rows_in_report_dates,3330234
+reference_clean_rows_in_evening_window,853758
