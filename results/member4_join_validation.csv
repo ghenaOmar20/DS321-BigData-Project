@@ -1,0 +1,2 @@
+Lookup_Total_Rows,Lookup_Unique_Keys,Lookup_Duplicate_Keys,Lookup_Missing_Keys,Rows_Before_Join,Rows_After_Join,Row_Count_Difference,Row_Count_Preserved,Unmatched_Rows,Unmatched_Percentage,Null_Pickup_IDs,Unknown_Zone_264,Outside_NYC_265,EWR_Zone_1,Total_Special_Zone_Rows,Special_Zone_Percentage
+265,265,0,0,5972150,5972150,0,True,0,0.0,0,20021,3091,582,23694,0.3967

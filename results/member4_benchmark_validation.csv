@@ -1,0 +1,11 @@
+Requirement,Expected,Actual,Passed
+Fixed shuffle partitions,4,4,True
+Adaptive execution disabled,false,false,True
+Spark local execution,local[2],local[2],True
+Available CPU cores,2,2,True
+Persisted Spark RDDs,0,0,True
+Small sample size,100000,100000,True
+Large sample size,1000000,1000000,True
+Warm-up runs policy,1,1,True
+Timed runs policy,3,3,True
+Read input every run policy,True,True,True

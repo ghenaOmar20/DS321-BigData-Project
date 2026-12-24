@@ -1,0 +1,4 @@
+LocationID,Borough,Zone,Service_Zone,Trip_Count,Percentage_of_All_Trips
+1,EWR,Newark Airport,EWR,582,0.0097
+264,Unknown,N/A,N/A,20021,0.3352
+265,N/A,Outside of NYC,N/A,3091,0.0518

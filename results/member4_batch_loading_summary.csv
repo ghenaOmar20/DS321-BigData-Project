@@ -1,0 +1,4 @@
+Stage,Incoming_Records,Inserted_Records,Skipped_Records,row_count,unique_ids,null_ids,duplicate_ids,evening_pickups
+After_Batch_A,2921788,2921788,0,2921788,2921788,0,0,752484
+After_Batch_B,2965093,2965093,0,5886881,5886881,0,0,853758
+After_Batch_B_Reload,2965093,0,2965093,5886881,5886881,0,0,853758

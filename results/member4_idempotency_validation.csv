@@ -1,0 +1,6 @@
+Metric,Before_Reload,After_Reload,Difference,Unchanged
+row_count,5886881,5886881,0,True
+unique_ids,5886881,5886881,0,True
+null_ids,0,0,0,True
+duplicate_ids,0,0,0,True
+evening_pickups,853758,853758,0,True

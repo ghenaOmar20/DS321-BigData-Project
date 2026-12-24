@@ -1,0 +1,9 @@
+Sample_Size,Stage,Round,First_Tool,Second_Tool,Timed
+100000,Warm-up,0,pandas,Spark,False
+100000,Timed,1,pandas,Spark,True
+100000,Timed,2,Spark,pandas,True
+100000,Timed,3,pandas,Spark,True
+1000000,Warm-up,0,pandas,Spark,False
+1000000,Timed,1,pandas,Spark,True
+1000000,Timed,2,Spark,pandas,True
+1000000,Timed,3,pandas,Spark,True
