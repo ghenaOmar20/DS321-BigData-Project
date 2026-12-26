@@ -1,0 +1,1311 @@
+week_start,PULocationID,rows,evening_trips,Borough,Zone
+2024-01-01,2,0,0,Queens,Jamaica Bay
+2024-01-01,3,8,2,Bronx,Allerton/Pelham Gardens
+2024-01-01,4,192,22,Manhattan,Alphabet City
+2024-01-01,5,0,0,Staten Island,Arden Heights
+2024-01-01,6,3,0,Staten Island,Arrochar/Fort Wadsworth
+2024-01-01,7,154,19,Queens,Astoria
+2024-01-01,8,0,0,Queens,Astoria Park
+2024-01-01,9,1,0,Queens,Auburndale
+2024-01-01,10,77,14,Queens,Baisley Park
+2024-01-01,11,2,1,Brooklyn,Bath Beach
+2024-01-01,12,94,15,Manhattan,Battery Park
+2024-01-01,13,885,264,Manhattan,Battery Park City
+2024-01-01,14,22,3,Brooklyn,Bay Ridge
+2024-01-01,15,2,0,Queens,Bay Terrace/Fort Totten
+2024-01-01,16,4,0,Queens,Bayside
+2024-01-01,17,52,6,Brooklyn,Bedford
+2024-01-01,18,14,1,Bronx,Bedford Park
+2024-01-01,19,10,5,Queens,Bellerose
+2024-01-01,20,7,1,Bronx,Belmont
+2024-01-01,21,8,1,Brooklyn,Bensonhurst East
+2024-01-01,22,9,2,Brooklyn,Bensonhurst West
+2024-01-01,23,0,0,Staten Island,Bloomfield/Emerson Hill
+2024-01-01,24,595,131,Manhattan,Bloomingdale
+2024-01-01,25,85,10,Brooklyn,Boerum Hill
+2024-01-01,26,18,1,Brooklyn,Borough Park
+2024-01-01,27,0,0,Queens,Breezy Point/Fort Tilden/Riis Beach
+2024-01-01,28,22,2,Queens,Briarwood/Jamaica Hills
+2024-01-01,29,6,1,Brooklyn,Brighton Beach
+2024-01-01,30,0,0,Queens,Broad Channel
+2024-01-01,31,1,1,Bronx,Bronx Park
+2024-01-01,32,9,1,Bronx,Bronxdale
+2024-01-01,33,73,20,Brooklyn,Brooklyn Heights
+2024-01-01,34,3,0,Brooklyn,Brooklyn Navy Yard
+2024-01-01,35,36,3,Brooklyn,Brownsville
+2024-01-01,36,31,1,Brooklyn,Bushwick North
+2024-01-01,37,48,3,Brooklyn,Bushwick South
+2024-01-01,38,10,0,Queens,Cambria Heights
+2024-01-01,39,33,2,Brooklyn,Canarsie
+2024-01-01,40,19,6,Brooklyn,Carroll Gardens
+2024-01-01,41,555,101,Manhattan,Central Harlem
+2024-01-01,42,240,36,Manhattan,Central Harlem North
+2024-01-01,43,3386,817,Manhattan,Central Park
+2024-01-01,44,0,0,Staten Island,Charleston/Tottenville
+2024-01-01,45,258,54,Manhattan,Chinatown
+2024-01-01,46,1,0,Bronx,City Island
+2024-01-01,47,16,0,Bronx,Claremont/Bathgate
+2024-01-01,48,5056,1172,Manhattan,Clinton East
+2024-01-01,49,34,8,Brooklyn,Clinton Hill
+2024-01-01,50,1116,184,Manhattan,Clinton West
+2024-01-01,51,22,1,Bronx,Co-Op City
+2024-01-01,52,23,2,Brooklyn,Cobble Hill
+2024-01-01,53,5,0,Queens,College Point
+2024-01-01,54,2,0,Brooklyn,Columbia Street
+2024-01-01,55,27,5,Brooklyn,Coney Island
+2024-01-01,56,25,6,Queens,Corona
+2024-01-01,57,0,0,Queens,Corona
+2024-01-01,58,0,0,Bronx,Country Club
+2024-01-01,59,0,0,Bronx,Crotona Park
+2024-01-01,60,10,0,Bronx,Crotona Park East
+2024-01-01,61,57,5,Brooklyn,Crown Heights North
+2024-01-01,62,22,2,Brooklyn,Crown Heights South
+2024-01-01,63,12,3,Brooklyn,Cypress Hills
+2024-01-01,64,5,1,Queens,Douglaston
+2024-01-01,65,117,22,Brooklyn,Downtown Brooklyn/MetroTech
+2024-01-01,66,66,14,Brooklyn,DUMBO/Vinegar Hill
+2024-01-01,67,3,1,Brooklyn,Dyker Heights
+2024-01-01,68,4546,1198,Manhattan,East Chelsea
+2024-01-01,69,31,3,Bronx,East Concourse/Concourse Village
+2024-01-01,70,798,243,Queens,East Elmhurst
+2024-01-01,71,27,0,Brooklyn,East Flatbush/Farragut
+2024-01-01,72,30,1,Brooklyn,East Flatbush/Remsen Village
+2024-01-01,73,4,0,Queens,East Flushing
+2024-01-01,74,439,62,Manhattan,East Harlem North
+2024-01-01,75,1124,224,Manhattan,East Harlem South
+2024-01-01,76,66,9,Brooklyn,East New York
+2024-01-01,77,15,1,Brooklyn,East New York/Pennsylvania Avenue
+2024-01-01,78,14,3,Bronx,East Tremont
+2024-01-01,79,4073,744,Manhattan,East Village
+2024-01-01,80,75,2,Brooklyn,East Williamsburg
+2024-01-01,81,3,0,Bronx,Eastchester
+2024-01-01,82,46,6,Queens,Elmhurst
+2024-01-01,83,13,2,Queens,Elmhurst/Maspeth
+2024-01-01,84,0,0,Staten Island,Eltingville/Annadale/Prince's Bay
+2024-01-01,85,16,1,Brooklyn,Erasmus
+2024-01-01,86,21,3,Queens,Far Rockaway
+2024-01-01,87,766,213,Manhattan,Financial District North
+2024-01-01,88,525,147,Manhattan,Financial District South
+2024-01-01,89,45,5,Brooklyn,Flatbush/Ditmas Park
+2024-01-01,90,2824,782,Manhattan,Flatiron
+2024-01-01,91,24,0,Brooklyn,Flatlands
+2024-01-01,92,17,3,Queens,Flushing
+2024-01-01,93,31,6,Queens,Flushing Meadows-Corona Park
+2024-01-01,94,3,0,Bronx,Fordham South
+2024-01-01,95,42,2,Queens,Forest Hills
+2024-01-01,96,1,1,Queens,Forest Park/Highland Park
+2024-01-01,97,57,11,Brooklyn,Fort Greene
+2024-01-01,98,4,0,Queens,Fresh Meadows
+2024-01-01,99,0,0,Staten Island,Freshkills Park
+2024-01-01,100,3305,874,Manhattan,Garment District
+2024-01-01,101,2,0,Queens,Glen Oaks
+2024-01-01,102,5,0,Queens,Glendale
+2024-01-01,103,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-01,104,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-01,105,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-01,106,7,1,Brooklyn,Gowanus
+2024-01-01,107,3520,771,Manhattan,Gramercy
+2024-01-01,108,1,0,Brooklyn,Gravesend
+2024-01-01,109,0,0,Staten Island,Great Kills
+2024-01-01,110,0,0,Staten Island,Great Kills Park
+2024-01-01,111,0,0,Brooklyn,Green-Wood Cemetery
+2024-01-01,112,60,8,Brooklyn,Greenpoint
+2024-01-01,113,2287,571,Manhattan,Greenwich Village North
+2024-01-01,114,2448,511,Manhattan,Greenwich Village South
+2024-01-01,115,1,0,Staten Island,Grymes Hill/Clifton
+2024-01-01,116,183,22,Manhattan,Hamilton Heights
+2024-01-01,117,20,3,Queens,Hammels/Arverne
+2024-01-01,118,0,0,Staten Island,Heartland Village/Todt Hill
+2024-01-01,119,16,0,Bronx,Highbridge
+2024-01-01,120,1,0,Manhattan,Highbridge Park
+2024-01-01,121,8,1,Queens,Hillcrest/Pomonok
+2024-01-01,122,3,0,Queens,Hollis
+2024-01-01,123,14,3,Brooklyn,Homecrest
+2024-01-01,124,13,1,Queens,Howard Beach
+2024-01-01,125,796,193,Manhattan,Hudson Sq
+2024-01-01,126,8,0,Bronx,Hunts Point
+2024-01-01,127,23,6,Manhattan,Inwood
+2024-01-01,128,0,0,Manhattan,Inwood Hill Park
+2024-01-01,129,77,8,Queens,Jackson Heights
+2024-01-01,130,64,10,Queens,Jamaica
+2024-01-01,131,5,0,Queens,Jamaica Estates
+2024-01-01,132,11467,2834,Queens,JFK Airport
+2024-01-01,133,10,4,Brooklyn,Kensington
+2024-01-01,134,22,6,Queens,Kew Gardens
+2024-01-01,135,8,0,Queens,Kew Gardens Hills
+2024-01-01,136,11,1,Bronx,Kingsbridge Heights
+2024-01-01,137,1888,484,Manhattan,Kips Bay
+2024-01-01,138,5706,1617,Queens,LaGuardia Airport
+2024-01-01,139,4,0,Queens,Laurelton
+2024-01-01,140,3485,839,Manhattan,Lenox Hill East
+2024-01-01,141,4312,1049,Manhattan,Lenox Hill West
+2024-01-01,142,7090,1990,Manhattan,Lincoln Square East
+2024-01-01,143,2423,572,Manhattan,Lincoln Square West
+2024-01-01,144,1708,442,Manhattan,Little Italy/NoLiTa
+2024-01-01,145,183,33,Queens,Long Island City/Hunters Point
+2024-01-01,146,107,19,Queens,Long Island City/Queens Plaza
+2024-01-01,147,7,0,Bronx,Longwood
+2024-01-01,148,1870,275,Manhattan,Lower East Side
+2024-01-01,149,13,1,Brooklyn,Madison
+2024-01-01,150,4,1,Brooklyn,Manhattan Beach
+2024-01-01,151,1764,387,Manhattan,Manhattan Valley
+2024-01-01,152,189,47,Manhattan,Manhattanville
+2024-01-01,153,5,2,Manhattan,Marble Hill
+2024-01-01,154,3,1,Brooklyn,Marine Park/Floyd Bennett Field
+2024-01-01,155,13,1,Brooklyn,Marine Park/Mill Basin
+2024-01-01,156,0,0,Staten Island,Mariners Harbor
+2024-01-01,157,13,3,Queens,Maspeth
+2024-01-01,158,1385,292,Manhattan,Meatpacking/West Village West
+2024-01-01,159,14,2,Bronx,Melrose South
+2024-01-01,160,2,0,Queens,Middle Village
+2024-01-01,161,7931,2389,Manhattan,Midtown Center
+2024-01-01,162,5743,1712,Manhattan,Midtown East
+2024-01-01,163,4879,1429,Manhattan,Midtown North
+2024-01-01,164,3867,960,Manhattan,Midtown South
+2024-01-01,165,16,1,Brooklyn,Midwood
+2024-01-01,166,994,281,Manhattan,Morningside Heights
+2024-01-01,167,19,2,Bronx,Morrisania/Melrose
+2024-01-01,168,41,2,Bronx,Mott Haven/Port Morris
+2024-01-01,169,21,0,Bronx,Mount Hope
+2024-01-01,170,4787,1240,Manhattan,Murray Hill
+2024-01-01,171,4,0,Queens,Murray Hill-Queens
+2024-01-01,172,0,0,Staten Island,New Dorp/Midland Beach
+2024-01-01,173,8,1,Queens,North Corona
+2024-01-01,174,7,1,Bronx,Norwood
+2024-01-01,175,2,1,Queens,Oakland Gardens
+2024-01-01,176,0,0,Staten Island,Oakwood
+2024-01-01,177,19,2,Brooklyn,Ocean Hill
+2024-01-01,178,4,0,Brooklyn,Ocean Parkway South
+2024-01-01,179,42,3,Queens,Old Astoria
+2024-01-01,180,9,1,Queens,Ozone Park
+2024-01-01,181,60,9,Brooklyn,Park Slope
+2024-01-01,182,17,0,Bronx,Parkchester
+2024-01-01,183,0,0,Bronx,Pelham Bay
+2024-01-01,184,0,0,Bronx,Pelham Bay Park
+2024-01-01,185,6,0,Bronx,Pelham Parkway
+2024-01-01,186,6646,1706,Manhattan,Penn Station/Madison Sq West
+2024-01-01,187,0,0,Staten Island,Port Richmond
+2024-01-01,188,34,2,Brooklyn,Prospect-Lefferts Gardens
+2024-01-01,189,24,2,Brooklyn,Prospect Heights
+2024-01-01,190,6,0,Brooklyn,Prospect Park
+2024-01-01,191,16,0,Queens,Queens Village
+2024-01-01,192,4,1,Queens,Queensboro Hill
+2024-01-01,193,110,20,Queens,Queensbridge/Ravenswood
+2024-01-01,194,6,3,Manhattan,Randalls Island
+2024-01-01,195,43,1,Brooklyn,Red Hook
+2024-01-01,196,18,3,Queens,Rego Park
+2024-01-01,197,31,2,Queens,Richmond Hill
+2024-01-01,198,23,2,Queens,Ridgewood
+2024-01-01,199,0,0,Bronx,Rikers Island
+2024-01-01,200,8,0,Bronx,Riverdale/North Riverdale/Fieldston
+2024-01-01,201,3,1,Queens,Rockaway Park
+2024-01-01,202,8,1,Manhattan,Roosevelt Island
+2024-01-01,203,8,2,Queens,Rosedale
+2024-01-01,204,0,0,Staten Island,Rossville/Woodrow
+2024-01-01,205,24,0,Queens,Saint Albans
+2024-01-01,206,1,0,Staten Island,Saint George/New Brighton
+2024-01-01,207,10,0,Queens,Saint Michaels Cemetery/Woodside
+2024-01-01,208,13,0,Bronx,Schuylerville/Edgewater Park
+2024-01-01,209,281,69,Manhattan,Seaport
+2024-01-01,210,13,1,Brooklyn,Sheepshead Bay
+2024-01-01,211,1285,342,Manhattan,SoHo
+2024-01-01,212,9,0,Bronx,Soundview/Bruckner
+2024-01-01,213,29,0,Bronx,Soundview/Castle Hill
+2024-01-01,214,1,1,Staten Island,South Beach/Dongan Hills
+2024-01-01,215,42,5,Queens,South Jamaica
+2024-01-01,216,51,5,Queens,South Ozone Park
+2024-01-01,217,14,2,Brooklyn,South Williamsburg
+2024-01-01,218,22,1,Queens,Springfield Gardens North
+2024-01-01,219,32,1,Queens,Springfield Gardens South
+2024-01-01,220,9,1,Bronx,Spuyten Duyvil/Kingsbridge
+2024-01-01,221,0,0,Staten Island,Stapleton
+2024-01-01,222,19,2,Brooklyn,Starrett City
+2024-01-01,223,44,5,Queens,Steinway
+2024-01-01,224,235,31,Manhattan,Stuy Town/Peter Cooper Village
+2024-01-01,225,39,3,Brooklyn,Stuyvesant Heights
+2024-01-01,226,185,20,Queens,Sunnyside
+2024-01-01,227,6,1,Brooklyn,Sunset Park East
+2024-01-01,228,17,2,Brooklyn,Sunset Park West
+2024-01-01,229,3200,736,Manhattan,Sutton Place/Turtle Bay North
+2024-01-01,230,6758,1830,Manhattan,Times Sq/Theatre District
+2024-01-01,231,2100,560,Manhattan,TriBeCa/Civic Center
+2024-01-01,232,322,56,Manhattan,Two Bridges/Seward Park
+2024-01-01,233,1932,487,Manhattan,UN/Turtle Bay South
+2024-01-01,234,4037,1104,Manhattan,Union Sq
+2024-01-01,235,16,1,Bronx,University Heights/Morris Heights
+2024-01-01,236,7138,1624,Manhattan,Upper East Side North
+2024-01-01,237,7324,1721,Manhattan,Upper East Side South
+2024-01-01,238,4380,1001,Manhattan,Upper West Side North
+2024-01-01,239,5831,1432,Manhattan,Upper West Side South
+2024-01-01,240,1,0,Bronx,Van Cortlandt Park
+2024-01-01,241,11,0,Bronx,Van Cortlandt Village
+2024-01-01,242,13,1,Bronx,Van Nest/Morris Park
+2024-01-01,243,44,7,Manhattan,Washington Heights North
+2024-01-01,244,163,27,Manhattan,Washington Heights South
+2024-01-01,245,0,0,Staten Island,West Brighton
+2024-01-01,246,2586,772,Manhattan,West Chelsea/Hudson Yards
+2024-01-01,247,25,1,Bronx,West Concourse
+2024-01-01,248,13,1,Bronx,West Farms/Bronx River
+2024-01-01,249,3921,829,Manhattan,West Village
+2024-01-01,250,7,0,Bronx,Westchester Village/Unionport
+2024-01-01,251,1,0,Staten Island,Westerleigh
+2024-01-01,252,4,0,Queens,Whitestone
+2024-01-01,253,2,0,Queens,Willets Point
+2024-01-01,254,12,5,Bronx,Williamsbridge/Olinville
+2024-01-01,255,69,9,Brooklyn,Williamsburg (North Side)
+2024-01-01,256,63,8,Brooklyn,Williamsburg (South Side)
+2024-01-01,257,5,0,Brooklyn,Windsor Terrace
+2024-01-01,258,19,2,Queens,Woodhaven
+2024-01-01,259,5,1,Bronx,Woodlawn/Wakefield
+2024-01-01,260,64,4,Queens,Woodside
+2024-01-01,261,895,239,Manhattan,World Trade Center
+2024-01-01,262,2264,379,Manhattan,Yorkville East
+2024-01-01,263,3491,760,Manhattan,Yorkville West
+2024-01-08,2,0,0,Queens,Jamaica Bay
+2024-01-08,3,9,0,Bronx,Allerton/Pelham Gardens
+2024-01-08,4,257,19,Manhattan,Alphabet City
+2024-01-08,5,0,0,Staten Island,Arden Heights
+2024-01-08,6,0,0,Staten Island,Arrochar/Fort Wadsworth
+2024-01-08,7,117,19,Queens,Astoria
+2024-01-08,8,1,0,Queens,Astoria Park
+2024-01-08,9,4,0,Queens,Auburndale
+2024-01-08,10,67,10,Queens,Baisley Park
+2024-01-08,11,2,1,Brooklyn,Bath Beach
+2024-01-08,12,45,9,Manhattan,Battery Park
+2024-01-08,13,1009,354,Manhattan,Battery Park City
+2024-01-08,14,32,6,Brooklyn,Bay Ridge
+2024-01-08,15,1,0,Queens,Bay Terrace/Fort Totten
+2024-01-08,16,6,0,Queens,Bayside
+2024-01-08,17,26,5,Brooklyn,Bedford
+2024-01-08,18,11,1,Bronx,Bedford Park
+2024-01-08,19,1,0,Queens,Bellerose
+2024-01-08,20,7,1,Bronx,Belmont
+2024-01-08,21,13,0,Brooklyn,Bensonhurst East
+2024-01-08,22,7,0,Brooklyn,Bensonhurst West
+2024-01-08,23,0,0,Staten Island,Bloomfield/Emerson Hill
+2024-01-08,24,533,139,Manhattan,Bloomingdale
+2024-01-08,25,83,22,Brooklyn,Boerum Hill
+2024-01-08,26,20,1,Brooklyn,Borough Park
+2024-01-08,27,2,0,Queens,Breezy Point/Fort Tilden/Riis Beach
+2024-01-08,28,26,3,Queens,Briarwood/Jamaica Hills
+2024-01-08,29,13,1,Brooklyn,Brighton Beach
+2024-01-08,30,1,0,Queens,Broad Channel
+2024-01-08,31,0,0,Bronx,Bronx Park
+2024-01-08,32,4,0,Bronx,Bronxdale
+2024-01-08,33,69,21,Brooklyn,Brooklyn Heights
+2024-01-08,34,6,1,Brooklyn,Brooklyn Navy Yard
+2024-01-08,35,33,1,Brooklyn,Brownsville
+2024-01-08,36,13,2,Brooklyn,Bushwick North
+2024-01-08,37,33,5,Brooklyn,Bushwick South
+2024-01-08,38,19,5,Queens,Cambria Heights
+2024-01-08,39,46,1,Brooklyn,Canarsie
+2024-01-08,40,25,4,Brooklyn,Carroll Gardens
+2024-01-08,41,439,87,Manhattan,Central Harlem
+2024-01-08,42,208,30,Manhattan,Central Harlem North
+2024-01-08,43,3284,780,Manhattan,Central Park
+2024-01-08,44,0,0,Staten Island,Charleston/Tottenville
+2024-01-08,45,287,85,Manhattan,Chinatown
+2024-01-08,46,0,0,Bronx,City Island
+2024-01-08,47,14,1,Bronx,Claremont/Bathgate
+2024-01-08,48,5182,1287,Manhattan,Clinton East
+2024-01-08,49,28,6,Brooklyn,Clinton Hill
+2024-01-08,50,1131,200,Manhattan,Clinton West
+2024-01-08,51,34,1,Bronx,Co-Op City
+2024-01-08,52,36,7,Brooklyn,Cobble Hill
+2024-01-08,53,3,0,Queens,College Point
+2024-01-08,54,2,0,Brooklyn,Columbia Street
+2024-01-08,55,17,2,Brooklyn,Coney Island
+2024-01-08,56,14,1,Queens,Corona
+2024-01-08,57,0,0,Queens,Corona
+2024-01-08,58,0,0,Bronx,Country Club
+2024-01-08,59,0,0,Bronx,Crotona Park
+2024-01-08,60,9,0,Bronx,Crotona Park East
+2024-01-08,61,67,9,Brooklyn,Crown Heights North
+2024-01-08,62,22,2,Brooklyn,Crown Heights South
+2024-01-08,63,16,1,Brooklyn,Cypress Hills
+2024-01-08,64,3,0,Queens,Douglaston
+2024-01-08,65,92,24,Brooklyn,Downtown Brooklyn/MetroTech
+2024-01-08,66,44,10,Brooklyn,DUMBO/Vinegar Hill
+2024-01-08,67,6,0,Brooklyn,Dyker Heights
+2024-01-08,68,5289,1599,Manhattan,East Chelsea
+2024-01-08,69,15,1,Bronx,East Concourse/Concourse Village
+2024-01-08,70,821,215,Queens,East Elmhurst
+2024-01-08,71,35,0,Brooklyn,East Flatbush/Farragut
+2024-01-08,72,31,2,Brooklyn,East Flatbush/Remsen Village
+2024-01-08,73,3,0,Queens,East Flushing
+2024-01-08,74,397,74,Manhattan,East Harlem North
+2024-01-08,75,1221,235,Manhattan,East Harlem South
+2024-01-08,76,62,3,Brooklyn,East New York
+2024-01-08,77,19,2,Brooklyn,East New York/Pennsylvania Avenue
+2024-01-08,78,8,0,Bronx,East Tremont
+2024-01-08,79,4521,919,Manhattan,East Village
+2024-01-08,80,41,7,Brooklyn,East Williamsburg
+2024-01-08,81,6,1,Bronx,Eastchester
+2024-01-08,82,34,8,Queens,Elmhurst
+2024-01-08,83,9,2,Queens,Elmhurst/Maspeth
+2024-01-08,84,0,0,Staten Island,Eltingville/Annadale/Prince's Bay
+2024-01-08,85,16,0,Brooklyn,Erasmus
+2024-01-08,86,16,0,Queens,Far Rockaway
+2024-01-08,87,835,299,Manhattan,Financial District North
+2024-01-08,88,528,168,Manhattan,Financial District South
+2024-01-08,89,47,4,Brooklyn,Flatbush/Ditmas Park
+2024-01-08,90,3164,885,Manhattan,Flatiron
+2024-01-08,91,22,2,Brooklyn,Flatlands
+2024-01-08,92,15,1,Queens,Flushing
+2024-01-08,93,25,3,Queens,Flushing Meadows-Corona Park
+2024-01-08,94,5,1,Bronx,Fordham South
+2024-01-08,95,33,4,Queens,Forest Hills
+2024-01-08,96,1,0,Queens,Forest Park/Highland Park
+2024-01-08,97,85,16,Brooklyn,Fort Greene
+2024-01-08,98,7,0,Queens,Fresh Meadows
+2024-01-08,99,0,0,Staten Island,Freshkills Park
+2024-01-08,100,3278,858,Manhattan,Garment District
+2024-01-08,101,3,0,Queens,Glen Oaks
+2024-01-08,102,5,0,Queens,Glendale
+2024-01-08,103,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-08,104,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-08,105,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-08,106,11,1,Brooklyn,Gowanus
+2024-01-08,107,4095,1071,Manhattan,Gramercy
+2024-01-08,108,15,0,Brooklyn,Gravesend
+2024-01-08,109,0,0,Staten Island,Great Kills
+2024-01-08,110,0,0,Staten Island,Great Kills Park
+2024-01-08,111,0,0,Brooklyn,Green-Wood Cemetery
+2024-01-08,112,33,6,Brooklyn,Greenpoint
+2024-01-08,113,2789,751,Manhattan,Greenwich Village North
+2024-01-08,114,2896,623,Manhattan,Greenwich Village South
+2024-01-08,115,0,0,Staten Island,Grymes Hill/Clifton
+2024-01-08,116,148,25,Manhattan,Hamilton Heights
+2024-01-08,117,21,1,Queens,Hammels/Arverne
+2024-01-08,118,2,0,Staten Island,Heartland Village/Todt Hill
+2024-01-08,119,9,1,Bronx,Highbridge
+2024-01-08,120,0,0,Manhattan,Highbridge Park
+2024-01-08,121,14,1,Queens,Hillcrest/Pomonok
+2024-01-08,122,8,0,Queens,Hollis
+2024-01-08,123,13,1,Brooklyn,Homecrest
+2024-01-08,124,3,0,Queens,Howard Beach
+2024-01-08,125,920,240,Manhattan,Hudson Sq
+2024-01-08,126,7,0,Bronx,Hunts Point
+2024-01-08,127,12,2,Manhattan,Inwood
+2024-01-08,128,0,0,Manhattan,Inwood Hill Park
+2024-01-08,129,58,5,Queens,Jackson Heights
+2024-01-08,130,64,14,Queens,Jamaica
+2024-01-08,131,9,1,Queens,Jamaica Estates
+2024-01-08,132,9532,2604,Queens,JFK Airport
+2024-01-08,133,5,0,Brooklyn,Kensington
+2024-01-08,134,11,2,Queens,Kew Gardens
+2024-01-08,135,8,1,Queens,Kew Gardens Hills
+2024-01-08,136,14,0,Bronx,Kingsbridge Heights
+2024-01-08,137,2213,613,Manhattan,Kips Bay
+2024-01-08,138,6000,1532,Queens,LaGuardia Airport
+2024-01-08,139,14,1,Queens,Laurelton
+2024-01-08,140,4526,1137,Manhattan,Lenox Hill East
+2024-01-08,141,5066,1259,Manhattan,Lenox Hill West
+2024-01-08,142,7259,2090,Manhattan,Lincoln Square East
+2024-01-08,143,2418,603,Manhattan,Lincoln Square West
+2024-01-08,144,1748,491,Manhattan,Little Italy/NoLiTa
+2024-01-08,145,185,38,Queens,Long Island City/Hunters Point
+2024-01-08,146,102,12,Queens,Long Island City/Queens Plaza
+2024-01-08,147,10,0,Bronx,Longwood
+2024-01-08,148,1938,318,Manhattan,Lower East Side
+2024-01-08,149,8,1,Brooklyn,Madison
+2024-01-08,150,10,2,Brooklyn,Manhattan Beach
+2024-01-08,151,1630,376,Manhattan,Manhattan Valley
+2024-01-08,152,121,34,Manhattan,Manhattanville
+2024-01-08,153,4,1,Manhattan,Marble Hill
+2024-01-08,154,4,0,Brooklyn,Marine Park/Floyd Bennett Field
+2024-01-08,155,17,1,Brooklyn,Marine Park/Mill Basin
+2024-01-08,156,0,0,Staten Island,Mariners Harbor
+2024-01-08,157,14,0,Queens,Maspeth
+2024-01-08,158,1692,388,Manhattan,Meatpacking/West Village West
+2024-01-08,159,21,2,Bronx,Melrose South
+2024-01-08,160,5,1,Queens,Middle Village
+2024-01-08,161,9599,3256,Manhattan,Midtown Center
+2024-01-08,162,7164,2367,Manhattan,Midtown East
+2024-01-08,163,5682,1824,Manhattan,Midtown North
+2024-01-08,164,4403,1244,Manhattan,Midtown South
+2024-01-08,165,24,1,Brooklyn,Midwood
+2024-01-08,166,913,252,Manhattan,Morningside Heights
+2024-01-08,167,13,2,Bronx,Morrisania/Melrose
+2024-01-08,168,51,7,Bronx,Mott Haven/Port Morris
+2024-01-08,169,10,2,Bronx,Mount Hope
+2024-01-08,170,5634,1579,Manhattan,Murray Hill
+2024-01-08,171,3,0,Queens,Murray Hill-Queens
+2024-01-08,172,0,0,Staten Island,New Dorp/Midland Beach
+2024-01-08,173,1,0,Queens,North Corona
+2024-01-08,174,13,1,Bronx,Norwood
+2024-01-08,175,4,3,Queens,Oakland Gardens
+2024-01-08,176,1,0,Staten Island,Oakwood
+2024-01-08,177,16,0,Brooklyn,Ocean Hill
+2024-01-08,178,8,0,Brooklyn,Ocean Parkway South
+2024-01-08,179,30,2,Queens,Old Astoria
+2024-01-08,180,5,0,Queens,Ozone Park
+2024-01-08,181,52,7,Brooklyn,Park Slope
+2024-01-08,182,21,0,Bronx,Parkchester
+2024-01-08,183,2,0,Bronx,Pelham Bay
+2024-01-08,184,1,0,Bronx,Pelham Bay Park
+2024-01-08,185,12,1,Bronx,Pelham Parkway
+2024-01-08,186,6902,1632,Manhattan,Penn Station/Madison Sq West
+2024-01-08,187,0,0,Staten Island,Port Richmond
+2024-01-08,188,52,4,Brooklyn,Prospect-Lefferts Gardens
+2024-01-08,189,15,4,Brooklyn,Prospect Heights
+2024-01-08,190,2,0,Brooklyn,Prospect Park
+2024-01-08,191,23,3,Queens,Queens Village
+2024-01-08,192,4,0,Queens,Queensboro Hill
+2024-01-08,193,95,20,Queens,Queensbridge/Ravenswood
+2024-01-08,194,8,1,Manhattan,Randalls Island
+2024-01-08,195,7,0,Brooklyn,Red Hook
+2024-01-08,196,9,1,Queens,Rego Park
+2024-01-08,197,37,3,Queens,Richmond Hill
+2024-01-08,198,10,0,Queens,Ridgewood
+2024-01-08,199,0,0,Bronx,Rikers Island
+2024-01-08,200,5,0,Bronx,Riverdale/North Riverdale/Fieldston
+2024-01-08,201,8,0,Queens,Rockaway Park
+2024-01-08,202,20,4,Manhattan,Roosevelt Island
+2024-01-08,203,18,3,Queens,Rosedale
+2024-01-08,204,0,0,Staten Island,Rossville/Woodrow
+2024-01-08,205,24,3,Queens,Saint Albans
+2024-01-08,206,0,0,Staten Island,Saint George/New Brighton
+2024-01-08,207,13,0,Queens,Saint Michaels Cemetery/Woodside
+2024-01-08,208,8,0,Bronx,Schuylerville/Edgewater Park
+2024-01-08,209,295,94,Manhattan,Seaport
+2024-01-08,210,12,1,Brooklyn,Sheepshead Bay
+2024-01-08,211,1442,411,Manhattan,SoHo
+2024-01-08,212,4,0,Bronx,Soundview/Bruckner
+2024-01-08,213,21,2,Bronx,Soundview/Castle Hill
+2024-01-08,214,0,0,Staten Island,South Beach/Dongan Hills
+2024-01-08,215,29,3,Queens,South Jamaica
+2024-01-08,216,44,7,Queens,South Ozone Park
+2024-01-08,217,9,1,Brooklyn,South Williamsburg
+2024-01-08,218,26,2,Queens,Springfield Gardens North
+2024-01-08,219,27,5,Queens,Springfield Gardens South
+2024-01-08,220,12,1,Bronx,Spuyten Duyvil/Kingsbridge
+2024-01-08,221,0,0,Staten Island,Stapleton
+2024-01-08,222,23,1,Brooklyn,Starrett City
+2024-01-08,223,49,10,Queens,Steinway
+2024-01-08,224,222,38,Manhattan,Stuy Town/Peter Cooper Village
+2024-01-08,225,43,2,Brooklyn,Stuyvesant Heights
+2024-01-08,226,180,29,Queens,Sunnyside
+2024-01-08,227,6,0,Brooklyn,Sunset Park East
+2024-01-08,228,17,1,Brooklyn,Sunset Park West
+2024-01-08,229,3717,950,Manhattan,Sutton Place/Turtle Bay North
+2024-01-08,230,7102,1990,Manhattan,Times Sq/Theatre District
+2024-01-08,231,2478,743,Manhattan,TriBeCa/Civic Center
+2024-01-08,232,262,67,Manhattan,Two Bridges/Seward Park
+2024-01-08,233,2234,634,Manhattan,UN/Turtle Bay South
+2024-01-08,234,5251,1676,Manhattan,Union Sq
+2024-01-08,235,17,0,Bronx,University Heights/Morris Heights
+2024-01-08,236,9484,2230,Manhattan,Upper East Side North
+2024-01-08,237,9392,2331,Manhattan,Upper East Side South
+2024-01-08,238,4280,1033,Manhattan,Upper West Side North
+2024-01-08,239,6181,1508,Manhattan,Upper West Side South
+2024-01-08,240,2,0,Bronx,Van Cortlandt Park
+2024-01-08,241,9,0,Bronx,Van Cortlandt Village
+2024-01-08,242,11,0,Bronx,Van Nest/Morris Park
+2024-01-08,243,30,4,Manhattan,Washington Heights North
+2024-01-08,244,101,22,Manhattan,Washington Heights South
+2024-01-08,245,0,0,Staten Island,West Brighton
+2024-01-08,246,3640,1133,Manhattan,West Chelsea/Hudson Yards
+2024-01-08,247,14,4,Bronx,West Concourse
+2024-01-08,248,15,4,Bronx,West Farms/Bronx River
+2024-01-08,249,4713,1057,Manhattan,West Village
+2024-01-08,250,8,2,Bronx,Westchester Village/Unionport
+2024-01-08,251,0,0,Staten Island,Westerleigh
+2024-01-08,252,3,0,Queens,Whitestone
+2024-01-08,253,0,0,Queens,Willets Point
+2024-01-08,254,12,2,Bronx,Williamsbridge/Olinville
+2024-01-08,255,84,11,Brooklyn,Williamsburg (North Side)
+2024-01-08,256,59,9,Brooklyn,Williamsburg (South Side)
+2024-01-08,257,8,2,Brooklyn,Windsor Terrace
+2024-01-08,258,11,2,Queens,Woodhaven
+2024-01-08,259,9,0,Bronx,Woodlawn/Wakefield
+2024-01-08,260,47,3,Queens,Woodside
+2024-01-08,261,899,295,Manhattan,World Trade Center
+2024-01-08,262,2957,630,Manhattan,Yorkville East
+2024-01-08,263,4073,974,Manhattan,Yorkville West
+2024-01-15,2,0,0,Queens,Jamaica Bay
+2024-01-15,3,6,0,Bronx,Allerton/Pelham Gardens
+2024-01-15,4,253,32,Manhattan,Alphabet City
+2024-01-15,5,0,0,Staten Island,Arden Heights
+2024-01-15,6,2,0,Staten Island,Arrochar/Fort Wadsworth
+2024-01-15,7,112,10,Queens,Astoria
+2024-01-15,8,0,0,Queens,Astoria Park
+2024-01-15,9,2,0,Queens,Auburndale
+2024-01-15,10,65,8,Queens,Baisley Park
+2024-01-15,11,1,0,Brooklyn,Bath Beach
+2024-01-15,12,54,7,Manhattan,Battery Park
+2024-01-15,13,1043,369,Manhattan,Battery Park City
+2024-01-15,14,25,2,Brooklyn,Bay Ridge
+2024-01-15,15,5,1,Queens,Bay Terrace/Fort Totten
+2024-01-15,16,5,0,Queens,Bayside
+2024-01-15,17,28,3,Brooklyn,Bedford
+2024-01-15,18,11,2,Bronx,Bedford Park
+2024-01-15,19,2,0,Queens,Bellerose
+2024-01-15,20,10,1,Bronx,Belmont
+2024-01-15,21,11,1,Brooklyn,Bensonhurst East
+2024-01-15,22,16,0,Brooklyn,Bensonhurst West
+2024-01-15,23,0,0,Staten Island,Bloomfield/Emerson Hill
+2024-01-15,24,502,119,Manhattan,Bloomingdale
+2024-01-15,25,54,12,Brooklyn,Boerum Hill
+2024-01-15,26,15,1,Brooklyn,Borough Park
+2024-01-15,27,1,1,Queens,Breezy Point/Fort Tilden/Riis Beach
+2024-01-15,28,27,1,Queens,Briarwood/Jamaica Hills
+2024-01-15,29,5,0,Brooklyn,Brighton Beach
+2024-01-15,30,2,1,Queens,Broad Channel
+2024-01-15,31,0,0,Bronx,Bronx Park
+2024-01-15,32,6,1,Bronx,Bronxdale
+2024-01-15,33,97,17,Brooklyn,Brooklyn Heights
+2024-01-15,34,4,3,Brooklyn,Brooklyn Navy Yard
+2024-01-15,35,38,4,Brooklyn,Brownsville
+2024-01-15,36,15,0,Brooklyn,Bushwick North
+2024-01-15,37,31,6,Brooklyn,Bushwick South
+2024-01-15,38,6,1,Queens,Cambria Heights
+2024-01-15,39,49,4,Brooklyn,Canarsie
+2024-01-15,40,24,0,Brooklyn,Carroll Gardens
+2024-01-15,41,458,84,Manhattan,Central Harlem
+2024-01-15,42,195,31,Manhattan,Central Harlem North
+2024-01-15,43,3254,868,Manhattan,Central Park
+2024-01-15,44,0,0,Staten Island,Charleston/Tottenville
+2024-01-15,45,223,63,Manhattan,Chinatown
+2024-01-15,46,1,0,Bronx,City Island
+2024-01-15,47,16,1,Bronx,Claremont/Bathgate
+2024-01-15,48,5221,1168,Manhattan,Clinton East
+2024-01-15,49,27,3,Brooklyn,Clinton Hill
+2024-01-15,50,1188,257,Manhattan,Clinton West
+2024-01-15,51,11,1,Bronx,Co-Op City
+2024-01-15,52,35,6,Brooklyn,Cobble Hill
+2024-01-15,53,2,0,Queens,College Point
+2024-01-15,54,10,1,Brooklyn,Columbia Street
+2024-01-15,55,19,3,Brooklyn,Coney Island
+2024-01-15,56,23,4,Queens,Corona
+2024-01-15,57,0,0,Queens,Corona
+2024-01-15,58,0,0,Bronx,Country Club
+2024-01-15,59,0,0,Bronx,Crotona Park
+2024-01-15,60,8,0,Bronx,Crotona Park East
+2024-01-15,61,64,7,Brooklyn,Crown Heights North
+2024-01-15,62,26,1,Brooklyn,Crown Heights South
+2024-01-15,63,12,0,Brooklyn,Cypress Hills
+2024-01-15,64,5,0,Queens,Douglaston
+2024-01-15,65,111,26,Brooklyn,Downtown Brooklyn/MetroTech
+2024-01-15,66,43,14,Brooklyn,DUMBO/Vinegar Hill
+2024-01-15,67,6,1,Brooklyn,Dyker Heights
+2024-01-15,68,5429,1550,Manhattan,East Chelsea
+2024-01-15,69,24,2,Bronx,East Concourse/Concourse Village
+2024-01-15,70,813,220,Queens,East Elmhurst
+2024-01-15,71,26,1,Brooklyn,East Flatbush/Farragut
+2024-01-15,72,24,0,Brooklyn,East Flatbush/Remsen Village
+2024-01-15,73,3,0,Queens,East Flushing
+2024-01-15,74,391,79,Manhattan,East Harlem North
+2024-01-15,75,1226,284,Manhattan,East Harlem South
+2024-01-15,76,58,3,Brooklyn,East New York
+2024-01-15,77,14,1,Brooklyn,East New York/Pennsylvania Avenue
+2024-01-15,78,10,2,Bronx,East Tremont
+2024-01-15,79,4658,905,Manhattan,East Village
+2024-01-15,80,49,5,Brooklyn,East Williamsburg
+2024-01-15,81,8,1,Bronx,Eastchester
+2024-01-15,82,34,3,Queens,Elmhurst
+2024-01-15,83,15,1,Queens,Elmhurst/Maspeth
+2024-01-15,84,0,0,Staten Island,Eltingville/Annadale/Prince's Bay
+2024-01-15,85,15,1,Brooklyn,Erasmus
+2024-01-15,86,17,1,Queens,Far Rockaway
+2024-01-15,87,765,261,Manhattan,Financial District North
+2024-01-15,88,424,146,Manhattan,Financial District South
+2024-01-15,89,29,2,Brooklyn,Flatbush/Ditmas Park
+2024-01-15,90,3075,804,Manhattan,Flatiron
+2024-01-15,91,28,3,Brooklyn,Flatlands
+2024-01-15,92,18,2,Queens,Flushing
+2024-01-15,93,44,8,Queens,Flushing Meadows-Corona Park
+2024-01-15,94,1,0,Bronx,Fordham South
+2024-01-15,95,32,4,Queens,Forest Hills
+2024-01-15,96,0,0,Queens,Forest Park/Highland Park
+2024-01-15,97,73,16,Brooklyn,Fort Greene
+2024-01-15,98,7,1,Queens,Fresh Meadows
+2024-01-15,99,0,0,Staten Island,Freshkills Park
+2024-01-15,100,3033,799,Manhattan,Garment District
+2024-01-15,101,6,0,Queens,Glen Oaks
+2024-01-15,102,3,0,Queens,Glendale
+2024-01-15,103,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-15,104,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-15,105,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-15,106,19,4,Brooklyn,Gowanus
+2024-01-15,107,4057,1025,Manhattan,Gramercy
+2024-01-15,108,7,0,Brooklyn,Gravesend
+2024-01-15,109,0,0,Staten Island,Great Kills
+2024-01-15,110,0,0,Staten Island,Great Kills Park
+2024-01-15,111,0,0,Brooklyn,Green-Wood Cemetery
+2024-01-15,112,42,4,Brooklyn,Greenpoint
+2024-01-15,113,2848,721,Manhattan,Greenwich Village North
+2024-01-15,114,2940,608,Manhattan,Greenwich Village South
+2024-01-15,115,0,0,Staten Island,Grymes Hill/Clifton
+2024-01-15,116,161,19,Manhattan,Hamilton Heights
+2024-01-15,117,16,0,Queens,Hammels/Arverne
+2024-01-15,118,0,0,Staten Island,Heartland Village/Todt Hill
+2024-01-15,119,10,2,Bronx,Highbridge
+2024-01-15,120,1,0,Manhattan,Highbridge Park
+2024-01-15,121,10,0,Queens,Hillcrest/Pomonok
+2024-01-15,122,6,0,Queens,Hollis
+2024-01-15,123,11,0,Brooklyn,Homecrest
+2024-01-15,124,8,0,Queens,Howard Beach
+2024-01-15,125,970,247,Manhattan,Hudson Sq
+2024-01-15,126,4,0,Bronx,Hunts Point
+2024-01-15,127,20,5,Manhattan,Inwood
+2024-01-15,128,3,0,Manhattan,Inwood Hill Park
+2024-01-15,129,55,11,Queens,Jackson Heights
+2024-01-15,130,46,11,Queens,Jamaica
+2024-01-15,131,4,1,Queens,Jamaica Estates
+2024-01-15,132,9494,2446,Queens,JFK Airport
+2024-01-15,133,8,1,Brooklyn,Kensington
+2024-01-15,134,23,5,Queens,Kew Gardens
+2024-01-15,135,5,0,Queens,Kew Gardens Hills
+2024-01-15,136,9,1,Bronx,Kingsbridge Heights
+2024-01-15,137,2275,624,Manhattan,Kips Bay
+2024-01-15,138,6195,1731,Queens,LaGuardia Airport
+2024-01-15,139,15,0,Queens,Laurelton
+2024-01-15,140,4534,1191,Manhattan,Lenox Hill East
+2024-01-15,141,5204,1293,Manhattan,Lenox Hill West
+2024-01-15,142,6511,1826,Manhattan,Lincoln Square East
+2024-01-15,143,2344,536,Manhattan,Lincoln Square West
+2024-01-15,144,1872,499,Manhattan,Little Italy/NoLiTa
+2024-01-15,145,182,31,Queens,Long Island City/Hunters Point
+2024-01-15,146,113,28,Queens,Long Island City/Queens Plaza
+2024-01-15,147,10,1,Bronx,Longwood
+2024-01-15,148,1990,287,Manhattan,Lower East Side
+2024-01-15,149,5,0,Brooklyn,Madison
+2024-01-15,150,4,1,Brooklyn,Manhattan Beach
+2024-01-15,151,1559,347,Manhattan,Manhattan Valley
+2024-01-15,152,113,20,Manhattan,Manhattanville
+2024-01-15,153,2,1,Manhattan,Marble Hill
+2024-01-15,154,7,2,Brooklyn,Marine Park/Floyd Bennett Field
+2024-01-15,155,12,2,Brooklyn,Marine Park/Mill Basin
+2024-01-15,156,0,0,Staten Island,Mariners Harbor
+2024-01-15,157,22,3,Queens,Maspeth
+2024-01-15,158,1610,369,Manhattan,Meatpacking/West Village West
+2024-01-15,159,19,3,Bronx,Melrose South
+2024-01-15,160,9,2,Queens,Middle Village
+2024-01-15,161,9492,3316,Manhattan,Midtown Center
+2024-01-15,162,7195,2325,Manhattan,Midtown East
+2024-01-15,163,5906,1754,Manhattan,Midtown North
+2024-01-15,164,4447,1290,Manhattan,Midtown South
+2024-01-15,165,11,2,Brooklyn,Midwood
+2024-01-15,166,921,254,Manhattan,Morningside Heights
+2024-01-15,167,14,2,Bronx,Morrisania/Melrose
+2024-01-15,168,41,9,Bronx,Mott Haven/Port Morris
+2024-01-15,169,10,2,Bronx,Mount Hope
+2024-01-15,170,5696,1671,Manhattan,Murray Hill
+2024-01-15,171,4,1,Queens,Murray Hill-Queens
+2024-01-15,172,0,0,Staten Island,New Dorp/Midland Beach
+2024-01-15,173,4,2,Queens,North Corona
+2024-01-15,174,10,0,Bronx,Norwood
+2024-01-15,175,2,1,Queens,Oakland Gardens
+2024-01-15,176,0,0,Staten Island,Oakwood
+2024-01-15,177,28,4,Brooklyn,Ocean Hill
+2024-01-15,178,4,0,Brooklyn,Ocean Parkway South
+2024-01-15,179,46,10,Queens,Old Astoria
+2024-01-15,180,8,1,Queens,Ozone Park
+2024-01-15,181,62,13,Brooklyn,Park Slope
+2024-01-15,182,8,0,Bronx,Parkchester
+2024-01-15,183,3,0,Bronx,Pelham Bay
+2024-01-15,184,0,0,Bronx,Pelham Bay Park
+2024-01-15,185,11,2,Bronx,Pelham Parkway
+2024-01-15,186,7020,1713,Manhattan,Penn Station/Madison Sq West
+2024-01-15,187,0,0,Staten Island,Port Richmond
+2024-01-15,188,48,4,Brooklyn,Prospect-Lefferts Gardens
+2024-01-15,189,29,7,Brooklyn,Prospect Heights
+2024-01-15,190,2,0,Brooklyn,Prospect Park
+2024-01-15,191,24,1,Queens,Queens Village
+2024-01-15,192,1,0,Queens,Queensboro Hill
+2024-01-15,193,118,28,Queens,Queensbridge/Ravenswood
+2024-01-15,194,9,3,Manhattan,Randalls Island
+2024-01-15,195,23,3,Brooklyn,Red Hook
+2024-01-15,196,11,3,Queens,Rego Park
+2024-01-15,197,30,4,Queens,Richmond Hill
+2024-01-15,198,15,3,Queens,Ridgewood
+2024-01-15,199,0,0,Bronx,Rikers Island
+2024-01-15,200,7,0,Bronx,Riverdale/North Riverdale/Fieldston
+2024-01-15,201,4,0,Queens,Rockaway Park
+2024-01-15,202,9,2,Manhattan,Roosevelt Island
+2024-01-15,203,15,1,Queens,Rosedale
+2024-01-15,204,0,0,Staten Island,Rossville/Woodrow
+2024-01-15,205,20,1,Queens,Saint Albans
+2024-01-15,206,0,0,Staten Island,Saint George/New Brighton
+2024-01-15,207,17,0,Queens,Saint Michaels Cemetery/Woodside
+2024-01-15,208,10,0,Bronx,Schuylerville/Edgewater Park
+2024-01-15,209,298,106,Manhattan,Seaport
+2024-01-15,210,18,3,Brooklyn,Sheepshead Bay
+2024-01-15,211,1399,368,Manhattan,SoHo
+2024-01-15,212,13,2,Bronx,Soundview/Bruckner
+2024-01-15,213,15,1,Bronx,Soundview/Castle Hill
+2024-01-15,214,0,0,Staten Island,South Beach/Dongan Hills
+2024-01-15,215,49,8,Queens,South Jamaica
+2024-01-15,216,45,8,Queens,South Ozone Park
+2024-01-15,217,16,3,Brooklyn,South Williamsburg
+2024-01-15,218,21,2,Queens,Springfield Gardens North
+2024-01-15,219,36,7,Queens,Springfield Gardens South
+2024-01-15,220,8,2,Bronx,Spuyten Duyvil/Kingsbridge
+2024-01-15,221,0,0,Staten Island,Stapleton
+2024-01-15,222,9,0,Brooklyn,Starrett City
+2024-01-15,223,55,9,Queens,Steinway
+2024-01-15,224,263,54,Manhattan,Stuy Town/Peter Cooper Village
+2024-01-15,225,46,4,Brooklyn,Stuyvesant Heights
+2024-01-15,226,145,26,Queens,Sunnyside
+2024-01-15,227,6,1,Brooklyn,Sunset Park East
+2024-01-15,228,22,0,Brooklyn,Sunset Park West
+2024-01-15,229,3843,1014,Manhattan,Sutton Place/Turtle Bay North
+2024-01-15,230,7497,2025,Manhattan,Times Sq/Theatre District
+2024-01-15,231,2476,734,Manhattan,TriBeCa/Civic Center
+2024-01-15,232,226,46,Manhattan,Two Bridges/Seward Park
+2024-01-15,233,2239,637,Manhattan,UN/Turtle Bay South
+2024-01-15,234,5269,1564,Manhattan,Union Sq
+2024-01-15,235,18,0,Bronx,University Heights/Morris Heights
+2024-01-15,236,9448,2238,Manhattan,Upper East Side North
+2024-01-15,237,10109,2664,Manhattan,Upper East Side South
+2024-01-15,238,4326,983,Manhattan,Upper West Side North
+2024-01-15,239,6009,1502,Manhattan,Upper West Side South
+2024-01-15,240,0,0,Bronx,Van Cortlandt Park
+2024-01-15,241,8,2,Bronx,Van Cortlandt Village
+2024-01-15,242,9,1,Bronx,Van Nest/Morris Park
+2024-01-15,243,27,5,Manhattan,Washington Heights North
+2024-01-15,244,106,22,Manhattan,Washington Heights South
+2024-01-15,245,0,0,Staten Island,West Brighton
+2024-01-15,246,3764,1113,Manhattan,West Chelsea/Hudson Yards
+2024-01-15,247,21,1,Bronx,West Concourse
+2024-01-15,248,0,0,Bronx,West Farms/Bronx River
+2024-01-15,249,4782,1064,Manhattan,West Village
+2024-01-15,250,6,1,Bronx,Westchester Village/Unionport
+2024-01-15,251,0,0,Staten Island,Westerleigh
+2024-01-15,252,7,0,Queens,Whitestone
+2024-01-15,253,2,2,Queens,Willets Point
+2024-01-15,254,19,0,Bronx,Williamsbridge/Olinville
+2024-01-15,255,67,7,Brooklyn,Williamsburg (North Side)
+2024-01-15,256,70,17,Brooklyn,Williamsburg (South Side)
+2024-01-15,257,5,1,Brooklyn,Windsor Terrace
+2024-01-15,258,12,0,Queens,Woodhaven
+2024-01-15,259,7,0,Bronx,Woodlawn/Wakefield
+2024-01-15,260,42,4,Queens,Woodside
+2024-01-15,261,779,261,Manhattan,World Trade Center
+2024-01-15,262,3019,571,Manhattan,Yorkville East
+2024-01-15,263,4259,1056,Manhattan,Yorkville West
+2024-01-22,2,0,0,Queens,Jamaica Bay
+2024-01-22,3,13,0,Bronx,Allerton/Pelham Gardens
+2024-01-22,4,322,37,Manhattan,Alphabet City
+2024-01-22,5,0,0,Staten Island,Arden Heights
+2024-01-22,6,3,1,Staten Island,Arrochar/Fort Wadsworth
+2024-01-22,7,119,19,Queens,Astoria
+2024-01-22,8,1,0,Queens,Astoria Park
+2024-01-22,9,2,1,Queens,Auburndale
+2024-01-22,10,75,13,Queens,Baisley Park
+2024-01-22,11,4,1,Brooklyn,Bath Beach
+2024-01-22,12,40,3,Manhattan,Battery Park
+2024-01-22,13,1226,425,Manhattan,Battery Park City
+2024-01-22,14,28,4,Brooklyn,Bay Ridge
+2024-01-22,15,1,0,Queens,Bay Terrace/Fort Totten
+2024-01-22,16,5,0,Queens,Bayside
+2024-01-22,17,38,5,Brooklyn,Bedford
+2024-01-22,18,21,1,Bronx,Bedford Park
+2024-01-22,19,3,0,Queens,Bellerose
+2024-01-22,20,13,1,Bronx,Belmont
+2024-01-22,21,10,1,Brooklyn,Bensonhurst East
+2024-01-22,22,11,0,Brooklyn,Bensonhurst West
+2024-01-22,23,0,0,Staten Island,Bloomfield/Emerson Hill
+2024-01-22,24,530,105,Manhattan,Bloomingdale
+2024-01-22,25,77,17,Brooklyn,Boerum Hill
+2024-01-22,26,17,1,Brooklyn,Borough Park
+2024-01-22,27,0,0,Queens,Breezy Point/Fort Tilden/Riis Beach
+2024-01-22,28,33,4,Queens,Briarwood/Jamaica Hills
+2024-01-22,29,15,3,Brooklyn,Brighton Beach
+2024-01-22,30,0,0,Queens,Broad Channel
+2024-01-22,31,0,0,Bronx,Bronx Park
+2024-01-22,32,8,0,Bronx,Bronxdale
+2024-01-22,33,97,15,Brooklyn,Brooklyn Heights
+2024-01-22,34,6,2,Brooklyn,Brooklyn Navy Yard
+2024-01-22,35,36,1,Brooklyn,Brownsville
+2024-01-22,36,20,0,Brooklyn,Bushwick North
+2024-01-22,37,31,2,Brooklyn,Bushwick South
+2024-01-22,38,9,0,Queens,Cambria Heights
+2024-01-22,39,51,2,Brooklyn,Canarsie
+2024-01-22,40,27,1,Brooklyn,Carroll Gardens
+2024-01-22,41,444,77,Manhattan,Central Harlem
+2024-01-22,42,195,16,Manhattan,Central Harlem North
+2024-01-22,43,3261,810,Manhattan,Central Park
+2024-01-22,44,0,0,Staten Island,Charleston/Tottenville
+2024-01-22,45,262,63,Manhattan,Chinatown
+2024-01-22,46,1,0,Bronx,City Island
+2024-01-22,47,12,2,Bronx,Claremont/Bathgate
+2024-01-22,48,5370,1183,Manhattan,Clinton East
+2024-01-22,49,26,1,Brooklyn,Clinton Hill
+2024-01-22,50,1149,223,Manhattan,Clinton West
+2024-01-22,51,27,1,Bronx,Co-Op City
+2024-01-22,52,40,6,Brooklyn,Cobble Hill
+2024-01-22,53,5,2,Queens,College Point
+2024-01-22,54,5,1,Brooklyn,Columbia Street
+2024-01-22,55,22,3,Brooklyn,Coney Island
+2024-01-22,56,18,0,Queens,Corona
+2024-01-22,57,0,0,Queens,Corona
+2024-01-22,58,3,0,Bronx,Country Club
+2024-01-22,59,0,0,Bronx,Crotona Park
+2024-01-22,60,9,0,Bronx,Crotona Park East
+2024-01-22,61,73,8,Brooklyn,Crown Heights North
+2024-01-22,62,26,0,Brooklyn,Crown Heights South
+2024-01-22,63,10,1,Brooklyn,Cypress Hills
+2024-01-22,64,1,1,Queens,Douglaston
+2024-01-22,65,79,25,Brooklyn,Downtown Brooklyn/MetroTech
+2024-01-22,66,37,15,Brooklyn,DUMBO/Vinegar Hill
+2024-01-22,67,14,1,Brooklyn,Dyker Heights
+2024-01-22,68,5593,1534,Manhattan,East Chelsea
+2024-01-22,69,22,2,Bronx,East Concourse/Concourse Village
+2024-01-22,70,774,186,Queens,East Elmhurst
+2024-01-22,71,32,0,Brooklyn,East Flatbush/Farragut
+2024-01-22,72,18,1,Brooklyn,East Flatbush/Remsen Village
+2024-01-22,73,2,0,Queens,East Flushing
+2024-01-22,74,404,66,Manhattan,East Harlem North
+2024-01-22,75,1266,277,Manhattan,East Harlem South
+2024-01-22,76,67,5,Brooklyn,East New York
+2024-01-22,77,22,1,Brooklyn,East New York/Pennsylvania Avenue
+2024-01-22,78,12,1,Bronx,East Tremont
+2024-01-22,79,4972,908,Manhattan,East Village
+2024-01-22,80,45,4,Brooklyn,East Williamsburg
+2024-01-22,81,8,1,Bronx,Eastchester
+2024-01-22,82,44,7,Queens,Elmhurst
+2024-01-22,83,6,0,Queens,Elmhurst/Maspeth
+2024-01-22,84,0,0,Staten Island,Eltingville/Annadale/Prince's Bay
+2024-01-22,85,9,1,Brooklyn,Erasmus
+2024-01-22,86,19,0,Queens,Far Rockaway
+2024-01-22,87,821,240,Manhattan,Financial District North
+2024-01-22,88,479,146,Manhattan,Financial District South
+2024-01-22,89,40,2,Brooklyn,Flatbush/Ditmas Park
+2024-01-22,90,3468,882,Manhattan,Flatiron
+2024-01-22,91,32,2,Brooklyn,Flatlands
+2024-01-22,92,18,2,Queens,Flushing
+2024-01-22,93,45,11,Queens,Flushing Meadows-Corona Park
+2024-01-22,94,9,0,Bronx,Fordham South
+2024-01-22,95,32,3,Queens,Forest Hills
+2024-01-22,96,1,0,Queens,Forest Park/Highland Park
+2024-01-22,97,81,10,Brooklyn,Fort Greene
+2024-01-22,98,1,0,Queens,Fresh Meadows
+2024-01-22,99,0,0,Staten Island,Freshkills Park
+2024-01-22,100,3199,756,Manhattan,Garment District
+2024-01-22,101,5,0,Queens,Glen Oaks
+2024-01-22,102,5,0,Queens,Glendale
+2024-01-22,103,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-22,104,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-22,105,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-22,106,11,1,Brooklyn,Gowanus
+2024-01-22,107,4414,1044,Manhattan,Gramercy
+2024-01-22,108,15,2,Brooklyn,Gravesend
+2024-01-22,109,0,0,Staten Island,Great Kills
+2024-01-22,110,0,0,Staten Island,Great Kills Park
+2024-01-22,111,0,0,Brooklyn,Green-Wood Cemetery
+2024-01-22,112,48,3,Brooklyn,Greenpoint
+2024-01-22,113,2978,762,Manhattan,Greenwich Village North
+2024-01-22,114,2909,556,Manhattan,Greenwich Village South
+2024-01-22,115,0,0,Staten Island,Grymes Hill/Clifton
+2024-01-22,116,132,12,Manhattan,Hamilton Heights
+2024-01-22,117,17,1,Queens,Hammels/Arverne
+2024-01-22,118,1,0,Staten Island,Heartland Village/Todt Hill
+2024-01-22,119,9,1,Bronx,Highbridge
+2024-01-22,120,0,0,Manhattan,Highbridge Park
+2024-01-22,121,19,0,Queens,Hillcrest/Pomonok
+2024-01-22,122,5,0,Queens,Hollis
+2024-01-22,123,10,1,Brooklyn,Homecrest
+2024-01-22,124,7,0,Queens,Howard Beach
+2024-01-22,125,1019,228,Manhattan,Hudson Sq
+2024-01-22,126,4,1,Bronx,Hunts Point
+2024-01-22,127,15,3,Manhattan,Inwood
+2024-01-22,128,3,1,Manhattan,Inwood Hill Park
+2024-01-22,129,48,5,Queens,Jackson Heights
+2024-01-22,130,48,2,Queens,Jamaica
+2024-01-22,131,11,0,Queens,Jamaica Estates
+2024-01-22,132,8368,2262,Queens,JFK Airport
+2024-01-22,133,13,2,Brooklyn,Kensington
+2024-01-22,134,18,4,Queens,Kew Gardens
+2024-01-22,135,10,0,Queens,Kew Gardens Hills
+2024-01-22,136,14,0,Bronx,Kingsbridge Heights
+2024-01-22,137,2385,655,Manhattan,Kips Bay
+2024-01-22,138,5958,1660,Queens,LaGuardia Airport
+2024-01-22,139,17,0,Queens,Laurelton
+2024-01-22,140,4673,1175,Manhattan,Lenox Hill East
+2024-01-22,141,5142,1246,Manhattan,Lenox Hill West
+2024-01-22,142,7341,1860,Manhattan,Lincoln Square East
+2024-01-22,143,2389,515,Manhattan,Lincoln Square West
+2024-01-22,144,1863,406,Manhattan,Little Italy/NoLiTa
+2024-01-22,145,187,39,Queens,Long Island City/Hunters Point
+2024-01-22,146,91,12,Queens,Long Island City/Queens Plaza
+2024-01-22,147,7,2,Bronx,Longwood
+2024-01-22,148,2161,284,Manhattan,Lower East Side
+2024-01-22,149,9,1,Brooklyn,Madison
+2024-01-22,150,4,0,Brooklyn,Manhattan Beach
+2024-01-22,151,1662,339,Manhattan,Manhattan Valley
+2024-01-22,152,100,24,Manhattan,Manhattanville
+2024-01-22,153,5,1,Manhattan,Marble Hill
+2024-01-22,154,2,1,Brooklyn,Marine Park/Floyd Bennett Field
+2024-01-22,155,15,3,Brooklyn,Marine Park/Mill Basin
+2024-01-22,156,0,0,Staten Island,Mariners Harbor
+2024-01-22,157,21,0,Queens,Maspeth
+2024-01-22,158,1831,401,Manhattan,Meatpacking/West Village West
+2024-01-22,159,15,1,Bronx,Melrose South
+2024-01-22,160,5,1,Queens,Middle Village
+2024-01-22,161,10539,3507,Manhattan,Midtown Center
+2024-01-22,162,7806,2440,Manhattan,Midtown East
+2024-01-22,163,6302,1809,Manhattan,Midtown North
+2024-01-22,164,4660,1241,Manhattan,Midtown South
+2024-01-22,165,21,2,Brooklyn,Midwood
+2024-01-22,166,1019,261,Manhattan,Morningside Heights
+2024-01-22,167,26,1,Bronx,Morrisania/Melrose
+2024-01-22,168,44,5,Bronx,Mott Haven/Port Morris
+2024-01-22,169,18,1,Bronx,Mount Hope
+2024-01-22,170,5983,1652,Manhattan,Murray Hill
+2024-01-22,171,5,0,Queens,Murray Hill-Queens
+2024-01-22,172,0,0,Staten Island,New Dorp/Midland Beach
+2024-01-22,173,4,2,Queens,North Corona
+2024-01-22,174,15,3,Bronx,Norwood
+2024-01-22,175,5,0,Queens,Oakland Gardens
+2024-01-22,176,0,0,Staten Island,Oakwood
+2024-01-22,177,19,3,Brooklyn,Ocean Hill
+2024-01-22,178,3,0,Brooklyn,Ocean Parkway South
+2024-01-22,179,34,1,Queens,Old Astoria
+2024-01-22,180,2,0,Queens,Ozone Park
+2024-01-22,181,76,15,Brooklyn,Park Slope
+2024-01-22,182,14,0,Bronx,Parkchester
+2024-01-22,183,4,0,Bronx,Pelham Bay
+2024-01-22,184,0,0,Bronx,Pelham Bay Park
+2024-01-22,185,15,5,Bronx,Pelham Parkway
+2024-01-22,186,7449,1646,Manhattan,Penn Station/Madison Sq West
+2024-01-22,187,0,0,Staten Island,Port Richmond
+2024-01-22,188,58,8,Brooklyn,Prospect-Lefferts Gardens
+2024-01-22,189,29,5,Brooklyn,Prospect Heights
+2024-01-22,190,6,0,Brooklyn,Prospect Park
+2024-01-22,191,13,3,Queens,Queens Village
+2024-01-22,192,7,0,Queens,Queensboro Hill
+2024-01-22,193,128,28,Queens,Queensbridge/Ravenswood
+2024-01-22,194,5,2,Manhattan,Randalls Island
+2024-01-22,195,21,3,Brooklyn,Red Hook
+2024-01-22,196,22,4,Queens,Rego Park
+2024-01-22,197,29,3,Queens,Richmond Hill
+2024-01-22,198,8,0,Queens,Ridgewood
+2024-01-22,199,0,0,Bronx,Rikers Island
+2024-01-22,200,6,1,Bronx,Riverdale/North Riverdale/Fieldston
+2024-01-22,201,11,1,Queens,Rockaway Park
+2024-01-22,202,12,0,Manhattan,Roosevelt Island
+2024-01-22,203,10,0,Queens,Rosedale
+2024-01-22,204,0,0,Staten Island,Rossville/Woodrow
+2024-01-22,205,26,3,Queens,Saint Albans
+2024-01-22,206,0,0,Staten Island,Saint George/New Brighton
+2024-01-22,207,15,0,Queens,Saint Michaels Cemetery/Woodside
+2024-01-22,208,6,1,Bronx,Schuylerville/Edgewater Park
+2024-01-22,209,330,96,Manhattan,Seaport
+2024-01-22,210,13,1,Brooklyn,Sheepshead Bay
+2024-01-22,211,1447,340,Manhattan,SoHo
+2024-01-22,212,10,1,Bronx,Soundview/Bruckner
+2024-01-22,213,23,1,Bronx,Soundview/Castle Hill
+2024-01-22,214,0,0,Staten Island,South Beach/Dongan Hills
+2024-01-22,215,34,3,Queens,South Jamaica
+2024-01-22,216,40,2,Queens,South Ozone Park
+2024-01-22,217,7,0,Brooklyn,South Williamsburg
+2024-01-22,218,25,2,Queens,Springfield Gardens North
+2024-01-22,219,26,6,Queens,Springfield Gardens South
+2024-01-22,220,10,2,Bronx,Spuyten Duyvil/Kingsbridge
+2024-01-22,221,0,0,Staten Island,Stapleton
+2024-01-22,222,11,0,Brooklyn,Starrett City
+2024-01-22,223,53,7,Queens,Steinway
+2024-01-22,224,252,32,Manhattan,Stuy Town/Peter Cooper Village
+2024-01-22,225,36,4,Brooklyn,Stuyvesant Heights
+2024-01-22,226,159,18,Queens,Sunnyside
+2024-01-22,227,5,0,Brooklyn,Sunset Park East
+2024-01-22,228,9,0,Brooklyn,Sunset Park West
+2024-01-22,229,4154,1100,Manhattan,Sutton Place/Turtle Bay North
+2024-01-22,230,6984,1840,Manhattan,Times Sq/Theatre District
+2024-01-22,231,2784,790,Manhattan,TriBeCa/Civic Center
+2024-01-22,232,258,48,Manhattan,Two Bridges/Seward Park
+2024-01-22,233,2435,663,Manhattan,UN/Turtle Bay South
+2024-01-22,234,5844,1619,Manhattan,Union Sq
+2024-01-22,235,14,0,Bronx,University Heights/Morris Heights
+2024-01-22,236,10136,2398,Manhattan,Upper East Side North
+2024-01-22,237,10848,2872,Manhattan,Upper East Side South
+2024-01-22,238,4342,1006,Manhattan,Upper West Side North
+2024-01-22,239,6051,1398,Manhattan,Upper West Side South
+2024-01-22,240,0,0,Bronx,Van Cortlandt Park
+2024-01-22,241,8,0,Bronx,Van Cortlandt Village
+2024-01-22,242,9,2,Bronx,Van Nest/Morris Park
+2024-01-22,243,40,5,Manhattan,Washington Heights North
+2024-01-22,244,137,34,Manhattan,Washington Heights South
+2024-01-22,245,0,0,Staten Island,West Brighton
+2024-01-22,246,3997,1219,Manhattan,West Chelsea/Hudson Yards
+2024-01-22,247,28,4,Bronx,West Concourse
+2024-01-22,248,12,0,Bronx,West Farms/Bronx River
+2024-01-22,249,5081,982,Manhattan,West Village
+2024-01-22,250,5,1,Bronx,Westchester Village/Unionport
+2024-01-22,251,0,0,Staten Island,Westerleigh
+2024-01-22,252,8,1,Queens,Whitestone
+2024-01-22,253,2,1,Queens,Willets Point
+2024-01-22,254,18,1,Bronx,Williamsbridge/Olinville
+2024-01-22,255,103,11,Brooklyn,Williamsburg (North Side)
+2024-01-22,256,57,7,Brooklyn,Williamsburg (South Side)
+2024-01-22,257,4,0,Brooklyn,Windsor Terrace
+2024-01-22,258,16,1,Queens,Woodhaven
+2024-01-22,259,4,0,Bronx,Woodlawn/Wakefield
+2024-01-22,260,57,5,Queens,Woodside
+2024-01-22,261,837,280,Manhattan,World Trade Center
+2024-01-22,262,3213,656,Manhattan,Yorkville East
+2024-01-22,263,4235,970,Manhattan,Yorkville West
+2024-01-29,2,0,0,Queens,Jamaica Bay
+2024-01-29,3,5,0,Bronx,Allerton/Pelham Gardens
+2024-01-29,4,263,22,Manhattan,Alphabet City
+2024-01-29,5,0,0,Staten Island,Arden Heights
+2024-01-29,6,0,0,Staten Island,Arrochar/Fort Wadsworth
+2024-01-29,7,102,10,Queens,Astoria
+2024-01-29,8,0,0,Queens,Astoria Park
+2024-01-29,9,2,0,Queens,Auburndale
+2024-01-29,10,64,15,Queens,Baisley Park
+2024-01-29,11,7,1,Brooklyn,Bath Beach
+2024-01-29,12,45,10,Manhattan,Battery Park
+2024-01-29,13,1175,376,Manhattan,Battery Park City
+2024-01-29,14,32,2,Brooklyn,Bay Ridge
+2024-01-29,15,4,1,Queens,Bay Terrace/Fort Totten
+2024-01-29,16,2,0,Queens,Bayside
+2024-01-29,17,42,8,Brooklyn,Bedford
+2024-01-29,18,15,1,Bronx,Bedford Park
+2024-01-29,19,11,2,Queens,Bellerose
+2024-01-29,20,7,1,Bronx,Belmont
+2024-01-29,21,14,1,Brooklyn,Bensonhurst East
+2024-01-29,22,5,0,Brooklyn,Bensonhurst West
+2024-01-29,23,1,1,Staten Island,Bloomfield/Emerson Hill
+2024-01-29,24,516,111,Manhattan,Bloomingdale
+2024-01-29,25,77,16,Brooklyn,Boerum Hill
+2024-01-29,26,14,0,Brooklyn,Borough Park
+2024-01-29,27,1,1,Queens,Breezy Point/Fort Tilden/Riis Beach
+2024-01-29,28,27,1,Queens,Briarwood/Jamaica Hills
+2024-01-29,29,9,1,Brooklyn,Brighton Beach
+2024-01-29,30,0,0,Queens,Broad Channel
+2024-01-29,31,0,0,Bronx,Bronx Park
+2024-01-29,32,10,1,Bronx,Bronxdale
+2024-01-29,33,102,17,Brooklyn,Brooklyn Heights
+2024-01-29,34,5,1,Brooklyn,Brooklyn Navy Yard
+2024-01-29,35,41,3,Brooklyn,Brownsville
+2024-01-29,36,14,4,Brooklyn,Bushwick North
+2024-01-29,37,22,4,Brooklyn,Bushwick South
+2024-01-29,38,14,3,Queens,Cambria Heights
+2024-01-29,39,52,2,Brooklyn,Canarsie
+2024-01-29,40,27,1,Brooklyn,Carroll Gardens
+2024-01-29,41,471,87,Manhattan,Central Harlem
+2024-01-29,42,209,34,Manhattan,Central Harlem North
+2024-01-29,43,3037,835,Manhattan,Central Park
+2024-01-29,44,0,0,Staten Island,Charleston/Tottenville
+2024-01-29,45,283,76,Manhattan,Chinatown
+2024-01-29,46,2,0,Bronx,City Island
+2024-01-29,47,9,2,Bronx,Claremont/Bathgate
+2024-01-29,48,5238,1216,Manhattan,Clinton East
+2024-01-29,49,39,4,Brooklyn,Clinton Hill
+2024-01-29,50,1047,232,Manhattan,Clinton West
+2024-01-29,51,23,1,Bronx,Co-Op City
+2024-01-29,52,44,5,Brooklyn,Cobble Hill
+2024-01-29,53,4,0,Queens,College Point
+2024-01-29,54,4,0,Brooklyn,Columbia Street
+2024-01-29,55,27,1,Brooklyn,Coney Island
+2024-01-29,56,14,0,Queens,Corona
+2024-01-29,57,0,0,Queens,Corona
+2024-01-29,58,0,0,Bronx,Country Club
+2024-01-29,59,0,0,Bronx,Crotona Park
+2024-01-29,60,4,0,Bronx,Crotona Park East
+2024-01-29,61,77,10,Brooklyn,Crown Heights North
+2024-01-29,62,27,1,Brooklyn,Crown Heights South
+2024-01-29,63,6,0,Brooklyn,Cypress Hills
+2024-01-29,64,4,1,Queens,Douglaston
+2024-01-29,65,87,15,Brooklyn,Downtown Brooklyn/MetroTech
+2024-01-29,66,28,3,Brooklyn,DUMBO/Vinegar Hill
+2024-01-29,67,6,1,Brooklyn,Dyker Heights
+2024-01-29,68,5428,1531,Manhattan,East Chelsea
+2024-01-29,69,23,2,Bronx,East Concourse/Concourse Village
+2024-01-29,70,780,212,Queens,East Elmhurst
+2024-01-29,71,23,0,Brooklyn,East Flatbush/Farragut
+2024-01-29,72,30,2,Brooklyn,East Flatbush/Remsen Village
+2024-01-29,73,4,0,Queens,East Flushing
+2024-01-29,74,425,89,Manhattan,East Harlem North
+2024-01-29,75,1316,267,Manhattan,East Harlem South
+2024-01-29,76,64,4,Brooklyn,East New York
+2024-01-29,77,15,0,Brooklyn,East New York/Pennsylvania Avenue
+2024-01-29,78,12,3,Bronx,East Tremont
+2024-01-29,79,4999,940,Manhattan,East Village
+2024-01-29,80,53,6,Brooklyn,East Williamsburg
+2024-01-29,81,7,2,Bronx,Eastchester
+2024-01-29,82,22,5,Queens,Elmhurst
+2024-01-29,83,9,3,Queens,Elmhurst/Maspeth
+2024-01-29,84,0,0,Staten Island,Eltingville/Annadale/Prince's Bay
+2024-01-29,85,14,0,Brooklyn,Erasmus
+2024-01-29,86,20,3,Queens,Far Rockaway
+2024-01-29,87,930,308,Manhattan,Financial District North
+2024-01-29,88,467,160,Manhattan,Financial District South
+2024-01-29,89,42,1,Brooklyn,Flatbush/Ditmas Park
+2024-01-29,90,3452,911,Manhattan,Flatiron
+2024-01-29,91,25,0,Brooklyn,Flatlands
+2024-01-29,92,16,2,Queens,Flushing
+2024-01-29,93,35,5,Queens,Flushing Meadows-Corona Park
+2024-01-29,94,6,1,Bronx,Fordham South
+2024-01-29,95,35,5,Queens,Forest Hills
+2024-01-29,96,0,0,Queens,Forest Park/Highland Park
+2024-01-29,97,76,12,Brooklyn,Fort Greene
+2024-01-29,98,6,0,Queens,Fresh Meadows
+2024-01-29,99,0,0,Staten Island,Freshkills Park
+2024-01-29,100,3108,780,Manhattan,Garment District
+2024-01-29,101,2,0,Queens,Glen Oaks
+2024-01-29,102,6,0,Queens,Glendale
+2024-01-29,103,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-29,104,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-29,105,0,0,Manhattan,Governor's Island/Ellis Island/Liberty Island
+2024-01-29,106,11,0,Brooklyn,Gowanus
+2024-01-29,107,4341,1084,Manhattan,Gramercy
+2024-01-29,108,7,0,Brooklyn,Gravesend
+2024-01-29,109,0,0,Staten Island,Great Kills
+2024-01-29,110,0,0,Staten Island,Great Kills Park
+2024-01-29,111,0,0,Brooklyn,Green-Wood Cemetery
+2024-01-29,112,38,3,Brooklyn,Greenpoint
+2024-01-29,113,3079,812,Manhattan,Greenwich Village North
+2024-01-29,114,3078,628,Manhattan,Greenwich Village South
+2024-01-29,115,1,0,Staten Island,Grymes Hill/Clifton
+2024-01-29,116,125,18,Manhattan,Hamilton Heights
+2024-01-29,117,19,0,Queens,Hammels/Arverne
+2024-01-29,118,0,0,Staten Island,Heartland Village/Todt Hill
+2024-01-29,119,16,4,Bronx,Highbridge
+2024-01-29,120,1,0,Manhattan,Highbridge Park
+2024-01-29,121,15,0,Queens,Hillcrest/Pomonok
+2024-01-29,122,12,1,Queens,Hollis
+2024-01-29,123,11,2,Brooklyn,Homecrest
+2024-01-29,124,3,0,Queens,Howard Beach
+2024-01-29,125,1018,251,Manhattan,Hudson Sq
+2024-01-29,126,2,0,Bronx,Hunts Point
+2024-01-29,127,13,4,Manhattan,Inwood
+2024-01-29,128,1,0,Manhattan,Inwood Hill Park
+2024-01-29,129,42,6,Queens,Jackson Heights
+2024-01-29,130,44,9,Queens,Jamaica
+2024-01-29,131,13,1,Queens,Jamaica Estates
+2024-01-29,132,8030,2223,Queens,JFK Airport
+2024-01-29,133,8,1,Brooklyn,Kensington
+2024-01-29,134,20,2,Queens,Kew Gardens
+2024-01-29,135,8,1,Queens,Kew Gardens Hills
+2024-01-29,136,10,1,Bronx,Kingsbridge Heights
+2024-01-29,137,2306,591,Manhattan,Kips Bay
+2024-01-29,138,5863,1669,Queens,LaGuardia Airport
+2024-01-29,139,16,0,Queens,Laurelton
+2024-01-29,140,4703,1111,Manhattan,Lenox Hill East
+2024-01-29,141,5150,1304,Manhattan,Lenox Hill West
+2024-01-29,142,6768,1827,Manhattan,Lincoln Square East
+2024-01-29,143,2460,587,Manhattan,Lincoln Square West
+2024-01-29,144,1874,456,Manhattan,Little Italy/NoLiTa
+2024-01-29,145,149,25,Queens,Long Island City/Hunters Point
+2024-01-29,146,99,18,Queens,Long Island City/Queens Plaza
+2024-01-29,147,6,1,Bronx,Longwood
+2024-01-29,148,2412,339,Manhattan,Lower East Side
+2024-01-29,149,10,1,Brooklyn,Madison
+2024-01-29,150,8,0,Brooklyn,Manhattan Beach
+2024-01-29,151,1652,376,Manhattan,Manhattan Valley
+2024-01-29,152,131,28,Manhattan,Manhattanville
+2024-01-29,153,1,0,Manhattan,Marble Hill
+2024-01-29,154,7,2,Brooklyn,Marine Park/Floyd Bennett Field
+2024-01-29,155,13,1,Brooklyn,Marine Park/Mill Basin
+2024-01-29,156,0,0,Staten Island,Mariners Harbor
+2024-01-29,157,26,1,Queens,Maspeth
+2024-01-29,158,1955,452,Manhattan,Meatpacking/West Village West
+2024-01-29,159,16,1,Bronx,Melrose South
+2024-01-29,160,8,0,Queens,Middle Village
+2024-01-29,161,10406,3452,Manhattan,Midtown Center
+2024-01-29,162,7648,2493,Manhattan,Midtown East
+2024-01-29,163,6314,1869,Manhattan,Midtown North
+2024-01-29,164,4642,1320,Manhattan,Midtown South
+2024-01-29,165,19,0,Brooklyn,Midwood
+2024-01-29,166,959,244,Manhattan,Morningside Heights
+2024-01-29,167,18,2,Bronx,Morrisania/Melrose
+2024-01-29,168,33,5,Bronx,Mott Haven/Port Morris
+2024-01-29,169,20,3,Bronx,Mount Hope
+2024-01-29,170,6022,1732,Manhattan,Murray Hill
+2024-01-29,171,8,0,Queens,Murray Hill-Queens
+2024-01-29,172,0,0,Staten Island,New Dorp/Midland Beach
+2024-01-29,173,4,0,Queens,North Corona
+2024-01-29,174,4,0,Bronx,Norwood
+2024-01-29,175,6,4,Queens,Oakland Gardens
+2024-01-29,176,0,0,Staten Island,Oakwood
+2024-01-29,177,25,0,Brooklyn,Ocean Hill
+2024-01-29,178,4,0,Brooklyn,Ocean Parkway South
+2024-01-29,179,37,6,Queens,Old Astoria
+2024-01-29,180,2,0,Queens,Ozone Park
+2024-01-29,181,77,10,Brooklyn,Park Slope
+2024-01-29,182,15,1,Bronx,Parkchester
+2024-01-29,183,1,0,Bronx,Pelham Bay
+2024-01-29,184,0,0,Bronx,Pelham Bay Park
+2024-01-29,185,6,1,Bronx,Pelham Parkway
+2024-01-29,186,7262,1669,Manhattan,Penn Station/Madison Sq West
+2024-01-29,187,0,0,Staten Island,Port Richmond
+2024-01-29,188,53,5,Brooklyn,Prospect-Lefferts Gardens
+2024-01-29,189,25,3,Brooklyn,Prospect Heights
+2024-01-29,190,4,2,Brooklyn,Prospect Park
+2024-01-29,191,19,0,Queens,Queens Village
+2024-01-29,192,5,0,Queens,Queensboro Hill
+2024-01-29,193,105,14,Queens,Queensbridge/Ravenswood
+2024-01-29,194,8,3,Manhattan,Randalls Island
+2024-01-29,195,19,1,Brooklyn,Red Hook
+2024-01-29,196,13,1,Queens,Rego Park
+2024-01-29,197,31,2,Queens,Richmond Hill
+2024-01-29,198,13,2,Queens,Ridgewood
+2024-01-29,199,1,0,Bronx,Rikers Island
+2024-01-29,200,4,1,Bronx,Riverdale/North Riverdale/Fieldston
+2024-01-29,201,7,0,Queens,Rockaway Park
+2024-01-29,202,8,1,Manhattan,Roosevelt Island
+2024-01-29,203,17,1,Queens,Rosedale
+2024-01-29,204,0,0,Staten Island,Rossville/Woodrow
+2024-01-29,205,21,1,Queens,Saint Albans
+2024-01-29,206,1,1,Staten Island,Saint George/New Brighton
+2024-01-29,207,15,0,Queens,Saint Michaels Cemetery/Woodside
+2024-01-29,208,7,1,Bronx,Schuylerville/Edgewater Park
+2024-01-29,209,348,88,Manhattan,Seaport
+2024-01-29,210,10,0,Brooklyn,Sheepshead Bay
+2024-01-29,211,1576,430,Manhattan,SoHo
+2024-01-29,212,11,2,Bronx,Soundview/Bruckner
+2024-01-29,213,21,4,Bronx,Soundview/Castle Hill
+2024-01-29,214,1,0,Staten Island,South Beach/Dongan Hills
+2024-01-29,215,46,8,Queens,South Jamaica
+2024-01-29,216,37,5,Queens,South Ozone Park
+2024-01-29,217,12,0,Brooklyn,South Williamsburg
+2024-01-29,218,16,0,Queens,Springfield Gardens North
+2024-01-29,219,32,3,Queens,Springfield Gardens South
+2024-01-29,220,7,0,Bronx,Spuyten Duyvil/Kingsbridge
+2024-01-29,221,0,0,Staten Island,Stapleton
+2024-01-29,222,18,0,Brooklyn,Starrett City
+2024-01-29,223,40,4,Queens,Steinway
+2024-01-29,224,255,40,Manhattan,Stuy Town/Peter Cooper Village
+2024-01-29,225,28,1,Brooklyn,Stuyvesant Heights
+2024-01-29,226,158,19,Queens,Sunnyside
+2024-01-29,227,10,1,Brooklyn,Sunset Park East
+2024-01-29,228,10,2,Brooklyn,Sunset Park West
+2024-01-29,229,3983,1015,Manhattan,Sutton Place/Turtle Bay North
+2024-01-29,230,7285,1980,Manhattan,Times Sq/Theatre District
+2024-01-29,231,2818,757,Manhattan,TriBeCa/Civic Center
+2024-01-29,232,281,52,Manhattan,Two Bridges/Seward Park
+2024-01-29,233,2369,680,Manhattan,UN/Turtle Bay South
+2024-01-29,234,5903,1817,Manhattan,Union Sq
+2024-01-29,235,9,0,Bronx,University Heights/Morris Heights
+2024-01-29,236,9938,2452,Manhattan,Upper East Side North
+2024-01-29,237,10315,2739,Manhattan,Upper East Side South
+2024-01-29,238,4474,972,Manhattan,Upper West Side North
+2024-01-29,239,6141,1575,Manhattan,Upper West Side South
+2024-01-29,240,0,0,Bronx,Van Cortlandt Park
+2024-01-29,241,9,1,Bronx,Van Cortlandt Village
+2024-01-29,242,7,1,Bronx,Van Nest/Morris Park
+2024-01-29,243,27,5,Manhattan,Washington Heights North
+2024-01-29,244,120,15,Manhattan,Washington Heights South
+2024-01-29,245,0,0,Staten Island,West Brighton
+2024-01-29,246,3177,1020,Manhattan,West Chelsea/Hudson Yards
+2024-01-29,247,21,1,Bronx,West Concourse
+2024-01-29,248,11,0,Bronx,West Farms/Bronx River
+2024-01-29,249,5107,1066,Manhattan,West Village
+2024-01-29,250,6,1,Bronx,Westchester Village/Unionport
+2024-01-29,251,0,0,Staten Island,Westerleigh
+2024-01-29,252,5,1,Queens,Whitestone
+2024-01-29,253,1,0,Queens,Willets Point
+2024-01-29,254,12,1,Bronx,Williamsbridge/Olinville
+2024-01-29,255,79,13,Brooklyn,Williamsburg (North Side)
+2024-01-29,256,60,8,Brooklyn,Williamsburg (South Side)
+2024-01-29,257,4,0,Brooklyn,Windsor Terrace
+2024-01-29,258,9,1,Queens,Woodhaven
+2024-01-29,259,9,1,Bronx,Woodlawn/Wakefield
+2024-01-29,260,60,9,Queens,Woodside
+2024-01-29,261,917,291,Manhattan,World Trade Center
+2024-01-29,262,3116,604,Manhattan,Yorkville East
+2024-01-29,263,4310,1051,Manhattan,Yorkville West
